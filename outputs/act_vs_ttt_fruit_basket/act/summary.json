@@ -1,0 +1,32 @@
+{
+  "model": "act",
+  "best_validation_action_mae": 0.02642937632036982,
+  "best_per_dimension_mae": [
+    0.03478919700719416,
+    0.026016644388437274,
+    0.03425272963941097,
+    0.02088415175676346,
+    0.001167231948420522,
+    0.053505877126008274,
+    0.001820218563079834,
+    0.04125973456539214,
+    0.029411986097693445,
+    0.03803041987121106,
+    0.02674771472811699,
+    0.001200717908795923,
+    0.05920883398503066,
+    0.0017158108996227384
+  ],
+  "best_checkpoint": "/home/luv-jain/robotttt/outputs/act_vs_ttt_fruit_basket/act/best.pt",
+  "last_checkpoint": "/home/luv-jain/robotttt/outputs/act_vs_ttt_fruit_basket/act/last.pt",
+  "parameters": 1548222,
+  "steps": 5000,
+  "train_episodes": 90,
+  "validation_episodes": 10,
+  "history_len": 8,
+  "chunk_len": 16,
+  "resolution": [
+    320,
+    240
+  ]
+}

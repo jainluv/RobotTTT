@@ -1,0 +1,2 @@
+step,train_action_l1,val_norm_mae,val_raw_mae,val_raw_rmse,learning_rate
+25,0.5627294063568116,0.3484385635171618,0.05768314739107154,0.09827757074886671,0.0

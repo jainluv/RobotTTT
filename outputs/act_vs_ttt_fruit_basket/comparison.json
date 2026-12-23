@@ -1,0 +1,66 @@
+{
+  "act": {
+    "model": "act",
+    "best_validation_action_mae": 0.02642937632036982,
+    "best_per_dimension_mae": [
+      0.03478919700719416,
+      0.026016644388437274,
+      0.03425272963941097,
+      0.02088415175676346,
+      0.001167231948420522,
+      0.053505877126008274,
+      0.001820218563079834,
+      0.04125973456539214,
+      0.029411986097693445,
+      0.03803041987121106,
+      0.02674771472811699,
+      0.001200717908795923,
+      0.05920883398503066,
+      0.0017158108996227384
+    ],
+    "best_checkpoint": "/home/luv-jain/robotttt/outputs/act_vs_ttt_fruit_basket/act/best.pt",
+    "last_checkpoint": "/home/luv-jain/robotttt/outputs/act_vs_ttt_fruit_basket/act/last.pt",
+    "parameters": 1548222,
+    "steps": 5000,
+    "train_episodes": 90,
+    "validation_episodes": 10,
+    "history_len": 8,
+    "chunk_len": 16,
+    "resolution": [
+      320,
+      240
+    ]
+  },
+  "ttt": {
+    "model": "ttt",
+    "best_validation_action_mae": 0.024795340346853274,
+    "best_per_dimension_mae": [
+      0.035118055157363416,
+      0.018469808623194695,
+      0.027118923515081408,
+      0.018599296733736993,
+      0.0012633960403036328,
+      0.04688736633397639,
+      0.0016667320276610555,
+      0.03935044864192605,
+      0.03083707615733147,
+      0.04159216061234475,
+      0.025553997606039047,
+      0.0011762614329200007,
+      0.05735483630560339,
+      0.002146405668463558
+    ],
+    "best_checkpoint": "/home/luv-jain/robotttt/outputs/act_vs_ttt_fruit_basket/ttt/best.pt",
+    "last_checkpoint": "/home/luv-jain/robotttt/outputs/act_vs_ttt_fruit_basket/ttt/last.pt",
+    "parameters": 800768,
+    "steps": 5000,
+    "train_episodes": 90,
+    "validation_episodes": 10,
+    "history_len": 8,
+    "chunk_len": 16,
+    "resolution": [
+      320,
+      240
+    ]
+  }
+}
